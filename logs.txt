@@ -1,0 +1,17 @@
+commit a61ed7c72146e9665bf74d026a33fa3c7792b978
+Author: Rodolfo <programacion.cbtis147@gmail.com>
+Date:   Mon Dec 8 11:41:23 2025 -0600
+
+    Cambios en los colores de la pantalla principal
+
+commit c7943fe3e970f9e70cf440e23e38aa7938d3fde1
+Author: DESKTOP-26TJA7A\Rodolfo <iti.uas@gmail.com>
+Date:   Mon Dec 8 11:34:04 2025 -0600
+
+    Colores grises a la pantalla principal
+
+commit caac24655c43e79017f89119bb1da563fa915d00
+Author: DESKTOP-26TJA7A\Rodolfo <iti.uas@gmail.com>
+Date:   Mon Dec 8 11:19:50 2025 -0600
+
+    Configuración inicial del proyecto
